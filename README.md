@@ -18,17 +18,15 @@ I'm a Computer Science graduate passionate about developing full-stack web appli
 
 ## 🛠️ Technical Skills
 
-**Languages:** Python, JavaScript, SQL, C++
+**Languages:** Python
 
 **Backend:** Django, Django REST Framework, Flask, REST APIs, JWT
 
-**Frontend:** HTML5, CSS3, JavaScript, AJAX
+**Frontend:** HTML5, CSS3, JavaScript
 
-**Databases:** MySQL, SQLite, MongoDB (project experience)
+**Databases:** MySQL, SQLite
 
-**AI & Computer Vision:** TensorFlow, OpenCV, CNN, ResNet-50
-
-**Tools:** Git, GitHub, Postman, VS Code
+**Tools:** GitHub, VS Code
 
 ## 🚀 Featured Projects
 
