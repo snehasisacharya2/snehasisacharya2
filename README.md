@@ -1,92 +1,32 @@
-# Hi 👋, I'm Snehasish Acharya
+# Snehasish Acharya
 
-### Full Stack Developer | Python & Django Developer
+**Python & Django developer · B.Tech Computer Science & Engineering, 2026**
 
-🎓 B.Tech Computer Science & Engineering Graduate (2026)
-💼 Former Python Full Stack Intern at QSpiders / PySpiders
-📍 Odisha, India
-🎯 Open to Full Stack Developer and Python Developer opportunities
+I build database-backed web apps with Python and Django. I’m based in Odisha, India, and open to entry-level Python, Django backend, and full-stack roles.
 
-## 👨‍💻 About Me
+## Featured projects
 
-I'm a Computer Science graduate passionate about developing full-stack web applications, REST APIs, and AI-powered software solutions.
+| Project | What to explore |
+| --- | --- |
+| [ShopSphere](https://github.com/snehasisacharya2/shopsphere) | Django storefront with product search, category filters, and account-specific carts. See the storefront preview, sample catalog, and tests for cart totals and access control. |
+| [QuickSky Flights](https://github.com/snehasisacharya2/flight-management-system) | Django flight booking app with a sample flight, private booking history, and tests for booking validation and access control. |
+| [CraftMint (SkillCraft)](https://github.com/snehasisacharya2/craftmint) | B.Tech team project case study on an artisan marketplace, craft tourism, and a prototype Sambalpuri saree image classifier. Includes screenshots and a technical overview. |
 
-- 🔭 Projects: CraftMint, ShopSphere, Flight Management System
-- 🌱 Strengthening my full-stack development and problem-solving skills
-- 💬 Ask me about Python, Django, REST APIs, SQL and JavaScript
-- 🤝 Open to collaborating on software development projects
+## Technical skills
 
-## 🛠️ Technical Skills
+- **Backend:** Python, Django, Django REST Framework, Flask, REST APIs, JWT
+- **Frontend:** HTML, CSS, JavaScript
+- **Data and tools:** SQL, MySQL, SQLite, Git, GitHub, VS Code
 
-**Languages:** Python
+## Experience
 
-**Backend:** Django, Django REST Framework, Flask, REST APIs, JWT
+- **Python Full Stack Intern · QSpiders / PySpiders** (Dec 2025 – Jun 2026) — Developed Django modules and REST APIs, worked on authentication, and participated in Git workflows and code reviews.
+- **C++ Programming Intern · OCAC** (Apr 2024 – Dec 2024) — Built modular C++ applications using object-oriented programming and data structures.
 
-**Frontend:** HTML5, CSS3, JavaScript
+## Education and training
 
-**Databases:** MySQL, SQLite
+- **B.Tech, Computer Science & Engineering** · Bhubaneswar Engineering College, 2026
+- **Diploma, Mechanical Engineering** · Nalanda Institute of Technology, 2023
+- Python full-stack and Django training at QSpiders / PySpiders, and C++ certification at OCAC.
 
-**Tools:** GitHub, VS Code
-
-## 🚀 Featured Projects
-
-### 🧵 CraftMint (SkillCraft)
-AI-powered marketplace for regional crafts with Google Maps integration and computer vision-based fabric authenticity assessment.
-
-**Tech:** Python, Django, Flask, Node.js, MongoDB, OpenCV
-
-🔗 [Live Demo](https://craft-473e.onrender.com)
-
-### ✈️ Flight Management System
-Corporate flight booking platform with authentication, relational database models, profile management and protected transaction routes.
-
-**Tech:** Django, SQLite, HTML5, CSS3
-
-### 🛒 ShopSphere
-E-commerce platform with product filtering, shopping-cart operations and inventory management.
-
-**Tech:** Django, SQLite, JavaScript, HTML5
-
-### 👁️ Face Detection & Recognition
-Real-time computer vision application using Python and OpenCV.
-
-## 💼 Internship Experience
-
-**Python Full Stack Intern — QSpiders / PySpiders**
-Dec 2025 – Jun 2026
-- Developed Django application modules and RESTful APIs.
-- Implemented JWT authentication and bcrypt password hashing.
-- Participated in Git workflows and code reviews.
-
-**C++ Programming Intern — OCAC**
-Apr 2024 – Dec 2024
-- Built modular C++ applications using OOP and data structures.
-- Debugged memory issues and improved application stability.
-
-## 🎓 Education
-
-**B.Tech in Computer Science & Engineering**
-Bhubaneswar Engineering College | 2026 | CGPA: 7.2
-
-**Diploma in Mechanical Engineering**
-Nalanda Institute of Technology | 2023 | 86%
-
-## 📜 Certifications
-
-- Python Full Stack Development Training — QSpiders / PySpiders
-- Django Development Training — QSpiders / PySpiders
-- C++ Programming Certification — OCAC
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=snehasisacharya2&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=snehasisacharya2&layout=compact)
-
-## 🤝 Connect With Me
-
-[LinkedIn](https://www.linkedin.com/in/snehasish-acharya-9b2a0013b/) | [GitHub](https://github.com/snehasisacharya2)
-
----
-
-⭐ Open to entry-level Full Stack Developer, Python Developer and Django Backend Developer opportunities.
+[Connect with me on LinkedIn](https://www.linkedin.com/in/snehasish-acharya-9b2a0013b/)
